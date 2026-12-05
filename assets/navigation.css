@@ -261,28 +261,52 @@ footer .logo-mark {
 
 #nav .logo-text,
 footer .logo-text {
-  line-height: 1.35;
-  letter-spacing: .02em;
+  min-width: 0;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
 }
 
 #nav .logo-text small,
 footer .logo-text small {
-  margin-top: 3px;
-  letter-spacing: .14em;
+  margin-top: 2px;
+  letter-spacing: 0.04em;
 }
 
 @media (max-width: 520px) {
+  #nav .nav-in {
+    padding-inline: 16px;
+    gap: 6px;
+  }
+
   #nav .logo {
-    gap: 7px;
+    gap: 8px;
   }
 
   #nav .logo-mark {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    font-size: 15px;
   }
 
   #nav .logo-text {
     font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #nav .logo-text small {
+    font-size: 9.5px;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #nav .nav-action .btn {
+    padding: 8px 12px;
+    font-size: 12px;
   }
 }
 

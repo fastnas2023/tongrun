@@ -20,12 +20,16 @@
 }
 
 .site-footer .logo-mark {
-  background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%);
-  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.35);
+  background: transparent;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.site-footer .logo-text {
+  color: #f8fafc;
 }
 
 .site-footer .logo-text small {
-  color: #64748b;
+  color: #94a3b8;
 }
 
 .site-footer .footer-description {
@@ -75,8 +79,8 @@
 .site-footer-copy {
   margin-top: 36px;
   padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  color: #64748b;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
   font-size: 13px;
   letter-spacing: 0.02em;
 }
