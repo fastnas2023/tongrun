@@ -1,15 +1,17 @@
-.reading-header {padding: 116px 0 24px; background: var(--bg)}
-.reading-header h1 {margin: 8px 0; font-size: clamp(29px, 4vw, 48px); line-height: 1.26}
-.reading-header p {max-width: 44em; color: var(--ink-2); font-size: 16px; line-height: 1.65}
-.reading-list, .reading-planned, .reading-content {padding-block: clamp(24px, 4vw, 52px)}
+.reading-header {padding: clamp(118px, 12vw, 152px) 0 36px; background: var(--bg)}
+.reading-header h1 {margin: 10px 0; font-size: clamp(30px, 4.2vw, 50px); letter-spacing: -0.03em; line-height: 1.18}
+.reading-header p {max-width: 44em; color: var(--muted); font-size: 16.5px; line-height: 1.7}
+.reading-list, .reading-planned, .reading-content {padding-block: clamp(32px, 5vw, 64px)}
 .reading-card, .reading-next {
   display: block;
-  padding: clamp(18px, 3vw, 32px);
-  border: 1px solid var(--line-2);
-  border-radius: 12px;
+  padding: clamp(22px, 3.2vw, 34px);
+  border: 0;
+  border-radius: var(--r-lg);
   background: var(--surface);
+  box-shadow: var(--sh-s);
+  transition: transform var(--t-normal), box-shadow var(--t-normal);
 }
-.reading-card:hover {border-color: var(--blue)}
+.reading-card:hover {transform: translateY(-3px); box-shadow: var(--sh-m)}
 .reading-card h2, .reading-next h2, .reading-planned h2 {font-size: clamp(21px, 2.5vw, 28px); line-height: 1.4}
 .reading-card p, .reading-next p {margin-block: 8px; color: var(--ink-2); line-height: 1.65}
 .reading-topic, .reading-meta, .reading-header p.reading-meta {color: var(--blue); font-size: 14px}

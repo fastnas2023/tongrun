@@ -853,6 +853,46 @@
     opacity: 0.55;
     font-size: 11px;
   }
+  #main-content .home-products .product-stage-media {
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 18px;
+    background: #0a0a0c;
+    box-shadow: 0 28px 60px -12px rgba(0, 0, 0, 0.22);
+  }
+  #main-content .home-products .product-stage-media > a {
+    display: block;
+    overflow: hidden;
+  }
+  #main-content .home-products .product-stage-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    transition: transform 0.5s var(--ease);
+  }
+  #main-content .home-products .product-stage-media > a:hover img {
+    transform: scale(1.025);
+  }
+  #main-content .home-products .product-stage-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 16px;
+    background: #141416;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 12px;
+  }
+  #main-content .home-products .product-stage-badge {
+    color: var(--blue-2);
+    font-weight: 600;
+  }
+  #main-content .home-products .product-stage-steps {
+    color: var(--pro-muted);
+    letter-spacing: 0.02em;
+  }
   #main-content .home-products .product-concept-visual {
     min-height: 360px;
     padding: 36px;

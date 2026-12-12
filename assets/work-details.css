@@ -60,13 +60,16 @@
 .project-views figure a {
   display: block;
   overflow: hidden;
-  border: 1px solid var(--line-2);
-  border-radius: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
   background: var(--bg);
+  box-shadow: var(--sh-m);
+  transition: transform var(--t-normal), box-shadow var(--t-normal);
 }
 
 .project-views figure a:hover {
-  border-color: var(--blue);
+  transform: translateY(-3px);
+  box-shadow: var(--sh-l);
 }
 
 .project-views img {
