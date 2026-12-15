@@ -1,0 +1,1 @@
+import"./work-entrance.EmuXMPN7.js";

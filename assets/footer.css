@@ -40,6 +40,21 @@
   color: #94a3b8;
 }
 
+.site-footer .footer-lang {
+  margin-top: 12px;
+  font-size: 13.5px;
+}
+
+.site-footer .footer-lang a {
+  color: #60a5fa;
+  font-weight: 500;
+}
+
+.site-footer .footer-lang a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .site-footer h2 {
   margin-bottom: 12px;
   color: #f8fafc;
