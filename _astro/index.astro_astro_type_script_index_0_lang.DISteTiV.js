@@ -1,0 +1,1 @@
+import"./work-entrance.D7Jwd-nU.js";
