@@ -1,0 +1,1 @@
+import"./work-entrance.BRETpJ4y.js";
