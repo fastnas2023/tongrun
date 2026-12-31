@@ -60,12 +60,10 @@
   margin-bottom: 12px;
 }
 
-  /* ---------- nav (Adaptive Dark-over-Hero -> Light-on-Scroll) ---------- */
+  /* ---------- nav (Adaptive Dark-over-Hero -> Light-on-Scroll; layout handled by navigation.css) ---------- */
   body:has(.home-hero) #nav:not(.scrolled):not(:has(.nav-links.open)) {
-    background: transparent;
-    border-bottom-color: transparent;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
+    background-color: rgba(10, 15, 29, 0.36);
+    border-bottom-color: rgba(255, 255, 255, 0.08);
   }
   #nav:not(.scrolled) .logo-text{color:#f5f5f7}
   #nav:not(.scrolled) .logo-text small{color:#a1a1a6}
@@ -80,8 +78,7 @@
   #nav:not(.scrolled) .nav-submenu a:hover{background:rgba(255,255,255,.1);color:#ffffff}
   #nav:not(.scrolled) .menu-btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2)}
   #nav:not(.scrolled) .menu-btn span{background:#f5f5f7}
-  #nav.scrolled{background:rgba(251,251,253,.88);border-bottom-color:rgba(0,0,0,.08);box-shadow:0 4px 20px rgba(0,0,0,.04)}
-  .nav-in{max-width:1280px;margin:0 auto;padding:18px 40px;display:flex;align-items:center;justify-content:space-between}
+  #nav.scrolled{background-color:rgba(251,251,253,.88);border-bottom-color:rgba(0,0,0,.08);box-shadow:0 4px 20px rgba(0,0,0,.04)}
   .logo{display:flex;align-items:center;gap:12px;transition:opacity .22s ease}
   .logo-mark{position:relative;overflow:hidden;width:36px;height:36px;border-radius:10px;background:transparent;display:grid;place-items:center;box-shadow:0 4px 12px -2px rgba(10,15,29,.22),0 1px 3px rgba(10,15,29,.12);transition:transform .28s var(--ease),box-shadow .28s var(--ease)}
   .logo-mark svg{display:block;width:100%;height:100%}
@@ -89,10 +86,6 @@
   .logo:hover .logo-mark{transform:translateY(-1px) scale(1.04);box-shadow:0 8px 20px -3px rgba(29,78,216,.28),0 2px 6px rgba(10,15,29,.16)}
   .logo-text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",var(--sans);font-size:15.5px;font-weight:600;letter-spacing:-.015em;line-height:1.25;color:var(--ink)}
   .logo-text small{display:block;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",var(--sans);font-size:10.5px;letter-spacing:.03em;color:var(--faint);font-weight:500;margin-top:2px}
-  .nav-links{display:flex;gap:28px;font-size:13px;color:var(--ink-2);font-weight:500}
-  .nav-links a{position:relative;transition:color .2s ease}
-  .nav-links a:hover{color:var(--ink)}
-  .nav-links a::after{display:none}
   .btn {
   display: inline-flex;
   align-items: center;
@@ -138,11 +131,11 @@
   box-shadow: none;
 }
 
-  @media (min-width: 1081px) {
-    body #nav .nav-in {max-width: 1440px; min-height: 70px; padding-inline: clamp(32px, 4.2vw, 72px)}
-    body #nav .logo-mark {width: 34px; height: 34px}
-    body #nav .logo-text {font-size: 16px}
-    body #nav .nav-links {font-size: 14px}
+  @media (min-width: 1321px) {
+    #nav .nav-in {max-width: 1440px; min-height: 70px; padding-inline: clamp(32px, 4.2vw, 72px)}
+    #nav .logo-mark {width: 34px; height: 34px}
+    #nav .logo-text {font-size: 16px}
+    #nav .nav-links {font-size: 14px}
   }
   #delivery {scroll-margin-top: 72px}
   .hero-scroll {
@@ -1831,11 +1824,8 @@
     .cta-layout {grid-template-columns: minmax(0, 1fr)}
   }
 
-  @media(max-width:1080px){
-    .nav-links{display:none}
-  }
   @media(max-width:760px){
-    .wrap,.nav-in{padding-left:22px;padding-right:22px}
+    .wrap{padding-left:22px;padding-right:22px}
     section{padding:88px 0}
     .band-grid{grid-template-columns:1fr}
   }
@@ -1906,20 +1896,7 @@
   #toTop.show{opacity:1;transform:none;pointer-events:auto}
   #toTop:hover{background:var(--blue);color:#fff;border-color:var(--blue);transform:translateY(-3px)}
 
-  @media(max-width:1080px){
-    .menu-btn{display:flex}
-    .nav-in{padding-top:14px;padding-bottom:14px}
-    .nav-links:not(.open){display:none !important}
-    .nav-links{display:flex;position:fixed;top:72px;left:0;right:0;z-index:99;flex-direction:column;gap:0;background:rgba(255,255,255,.98);backdrop-filter:blur(20px);padding:10px 26px 24px;box-shadow:0 24px 40px rgba(25,55,110,.1);border-bottom:1px solid var(--line)}
-    .nav-links.open{display:flex !important}
-    .nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}
-    .nav-links a:last-child{border-bottom:none}
-    .nav-links a::after{display:none}
-    .nav-links .m-only{display:block;color:var(--blue);font-weight:500}
-  }
   @media(max-width:520px){
-    .nav-action .btn{padding:10px 15px;font-size:12px}
-    .logo-text{font-size:15px}
     #toTop{right:16px;bottom:16px}
   }
 
@@ -2194,9 +2171,42 @@
   color: var(--blue-2);
 }
 
+@media (max-width: 1200px) and (min-width: 861px) {
+  .work-feature {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: clamp(20px, 2.8vw, 36px);
+  }
+  .service-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .team-unified .founder-grid,
+  .cta-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .quick-brief-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .quick-brief-row .btn {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
+
 @media (max-width: 760px) {
   .work-tabs {
+    width: 100%;
     border-radius: var(--r-lg);
+    padding: 4px;
+  }
+  .work-tab {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 8px 12px;
+    font-size: 13.5px;
   }
   .quick-brief-row {
     grid-template-columns: minmax(0, 1fr);
@@ -2204,5 +2214,24 @@
   .quick-brief-row .btn {
     width: 100%;
     justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .audit-actions {
+    flex-direction: column;
+  }
+  .audit-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-metrics {
+    padding: 16px 14px;
+    gap: 14px 12px;
   }
 }

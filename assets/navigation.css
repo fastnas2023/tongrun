@@ -4,24 +4,29 @@
   left: 0;
   right: 0;
   z-index: 100;
-  background: rgba(251, 251, 253, 0.84);
+  background-color: rgba(251, 251, 253, 0.84);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   backdrop-filter: blur(20px) saturate(180%);
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
-  transition: background 0.32s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.32s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: translate3d(0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  will-change: background-color;
+  contain: layout style;
+  transition: background-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 #nav.scrolled {
-  background: rgba(251, 251, 253, 0.92);
+  background-color: rgba(251, 251, 253, 0.92);
   border-bottom-color: rgba(0, 0, 0, 0.1);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
 }
 
 body:has(.home-hero, .page-hero) #nav:not(.scrolled) {
-  background: rgba(12, 12, 16, 0.76);
-  border-bottom-color: rgba(255, 255, 255, 0.1);
+  background-color: rgba(12, 12, 16, 0.42);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
 }
 
 body:has(.home-hero, .page-hero) #nav:not(.scrolled) .logo-text {
@@ -241,7 +246,7 @@ body:has(.home-hero, .page-hero) #nav:not(.scrolled) .menu-btn span {
 
   .nav-links {
     position: fixed;
-    top: 72px;
+    top: 56px;
     left: 0;
     right: 0;
     z-index: 99;
@@ -254,7 +259,7 @@ body:has(.home-hero, .page-hero) #nav:not(.scrolled) .menu-btn span {
     padding: 10px 24px 28px;
     box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
     border-bottom: 1px solid var(--line);
-    max-height: calc(100dvh - 72px);
+    max-height: calc(100dvh - 56px);
     overflow-y: auto;
   }
 
