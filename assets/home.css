@@ -796,8 +796,11 @@
   .platform-list img[src$="woocommerce.svg"] {width: 96px; height: 28px}
 
   @media (max-width: 600px) {
-    .platform-group {padding: 16px 10px}
-    .platform-list {display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 0}
+    .platform-group {padding: 12px 8px}
+    .platform-list .platform-button {gap: 5px}
+    .platform-inline {margin-top: 10px; padding: 10px 8px 2px}
+    .platform-inline-copy strong {margin-bottom: 2px}
+    .platform-list {display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 0}
     .platform-list li {flex: 0 0 33.333%; font-size: 12px}
   }
 
@@ -1464,6 +1467,7 @@
 
 
   #toTop{position:fixed;right:28px;bottom:28px;width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:var(--sh-m);color:var(--blue);font-size:18px;line-height:1;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:.35s var(--ease);z-index:95}
+  #toTop.near-form {visibility: hidden; pointer-events: none; transition: none}
   #toTop.show{opacity:1;transform:none;pointer-events:auto}
   #toTop:hover{background:var(--blue);color:#fff;border-color:var(--blue);transform:translateY(-3px)}
 
@@ -1563,7 +1567,13 @@
   pointer-events: none;
 }
 .service-panel[hidden], .work-feature[hidden] {display: grid}
-.platform-group[hidden] {display: flex}
+@media (min-width: 601px) {
+  .platform-group[hidden] {display: flex}
+}
+@media (max-width: 600px) {
+  .platform-group[hidden] {display: none}
+  .platform-groups {overflow: clip}
+}
 .work-copy {display: flex; flex-direction: column; align-self: stretch; justify-content: center}
 @media (max-width: 860px) {
   .work-copy {justify-content: flex-start}
